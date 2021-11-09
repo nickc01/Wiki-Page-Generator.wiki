@@ -5,7 +5,7 @@ static void TestMatches(MatchCollection matches, List<MethodExtraction> listToAd
 ## Description:
 Tests if the matches are valid, and adds them to the the listToAddTo parameter  of they are valid
 
-Part of class [MethodExtraction](https://github.com/Darpaler/Escape-Room-AR/wiki/MethodExtraction-(Script))
+Part of class [MethodExtraction](https://github.com/nickc01/Wiki-Page-Generator/wiki/MethodExtraction-(Script))
 
 | Parameters | Description |
 | --- | --- |

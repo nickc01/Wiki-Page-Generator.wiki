@@ -5,7 +5,7 @@ static void TestMatches(MatchCollection matches, List<FieldExtraction> listToAdd
 ## Description:
 Tests if the matches are valid, and adds them to the the listToAddTo parameter  of they are valid
 
-Part of class [FieldExtraction](https://github.com/Darpaler/Escape-Room-AR/wiki/FieldExtraction-(Script))
+Part of class [FieldExtraction](https://github.com/nickc01/Wiki-Page-Generator/wiki/FieldExtraction-(Script))
 
 | Parameters | Description |
 | --- | --- |

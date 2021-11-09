@@ -16,5 +16,5 @@ Represents a method that has been extracted from a CS file
 
 | Private Functions | Description |
 | --- | --- |
-| [void TestMatches()](https://github.com/Darpaler/Escape-Room-AR/wiki/MethodExtraction-TestMatches-(Method)) | Tests if the matches are valid, and adds them to the the listToAddTo parameter  of they are valid |
-| [MethodCommentInfo PruneComments()](https://github.com/Darpaler/Escape-Room-AR/wiki/MethodExtraction-PruneComments-(Method)) |  |
+| [void TestMatches()](https://github.com/nickc01/Wiki-Page-Generator/wiki/MethodExtraction-TestMatches-(Method)) | Tests if the matches are valid, and adds them to the the listToAddTo parameter  of they are valid |
+| [MethodCommentInfo PruneComments()](https://github.com/nickc01/Wiki-Page-Generator/wiki/MethodExtraction-PruneComments-(Method)) |  |

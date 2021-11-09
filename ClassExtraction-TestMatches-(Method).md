@@ -5,7 +5,7 @@ static ClassExtraction TestMatches(MatchCollection matches, string className, Fu
 ## Description:
 Test if one of the matches is a valid class extraction
 
-Part of class [ClassExtraction](https://github.com/Darpaler/Escape-Room-AR/wiki/ClassExtraction-(Script))
+Part of class [ClassExtraction](https://github.com/nickc01/Wiki-Page-Generator/wiki/ClassExtraction-(Script))
 
 | Parameters | Description |
 | --- | --- |

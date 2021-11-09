@@ -5,7 +5,7 @@ static void CreateClassWikiPage(DirectoryInfo outputDir, AllExtractedInfo info, 
 ## Description:
 Creates pages for all the extracted methods of a class
 
-Part of class [Program](https://github.com/Darpaler/Escape-Room-AR/wiki/Program-(Script))
+Part of class [Program](https://github.com/nickc01/Wiki-Page-Generator/wiki/Program-(Script))
 
 | Parameters | Description |
 | --- | --- |
