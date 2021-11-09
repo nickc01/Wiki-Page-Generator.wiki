@@ -1,0 +1,12 @@
+## Function:
+```cs
+public static string TabsToSpaces(string input)
+```
+## Description:
+Converts all tabs into spaces
+
+Part of class [ExtractedInfo](https://github.com/Darpaler/Escape-Room-AR/wiki/ExtractedInfo-(Script))
+
+| Parameters | Description |
+| --- | --- |
+| input | The input string |

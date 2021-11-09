@@ -1,0 +1,18 @@
+## Description
+Represents a field that has been extracted from a CS file
+
+| Public Variables | Description |
+| --- | --- |
+| string Publicity | The publicity markers on the field |
+| string FieldType | The type of the field |
+| string FieldName | The name of the field |
+| string Indentation | How much indentation this field has |
+
+
+
+
+
+
+| Private Functions | Description |
+| --- | --- |
+| [void TestMatches()](https://github.com/Darpaler/Escape-Room-AR/wiki/FieldExtraction-TestMatches-(Method)) | Tests if the matches are valid, and adds them to the the listToAddTo parameter  of they are valid |
