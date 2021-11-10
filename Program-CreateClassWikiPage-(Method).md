@@ -3,7 +3,7 @@
 static void CreateClassWikiPage(DirectoryInfo outputDir, AllExtractedInfo info, List<string> addedPagesList)
 ```
 ## Description:
-Creates pages for all the extracted methods of a class
+Creates a page for the extracted class
 
 Part of class [Program](https://github.com/nickc01/Wiki-Page-Generator/wiki/Program-(Script))
 

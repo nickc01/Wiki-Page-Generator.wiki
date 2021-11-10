@@ -3,6 +3,7 @@ Represents a field that has been extracted from a CS file
 
 | Public Variables | Description |
 | --- | --- |
+| bool Serialized | Is the field marked with the [SerializedField] attribute? |
 | string Publicity | The publicity markers on the field |
 | string FieldType | The type of the field |
 | string FieldName | The name of the field |

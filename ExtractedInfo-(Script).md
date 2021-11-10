@@ -1,5 +1,5 @@
 ## Description
-
+Common base class for anything that is extracted from a CS file
 
 | Public Variables | Description |
 | --- | --- |

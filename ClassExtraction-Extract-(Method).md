@@ -1,6 +1,6 @@
 ## Function:
 ```cs
-public static ClassExtraction Extract(string fileContents, string className)
+public static ClassExtraction Extract(string fileContents, string className, out bool found)
 ```
 ## Description:
 Attempts to extract a class from the input file text. Returns null if it cannot be found
